@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Tate",
+    "age": 97,
+    "address": {
+        "street": "James Tunnel",
+        "city": "Davidton",
+        "state": "Hawaii",
+        "zip": "66690"
+    },
+    "contact": {
+        "phone": "(900)951-9037",
+        "servicePhone": "800634788"
+    },
+    "birthday": "1928-03-10",
+    "ip": "143.146.167.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial benefit sea skin the kind human. Suggest dark cost from local easy recognize. Case subject huge believe these.",
+        "bio": "Stock little her event treat smile. Factor present list mean want will international. Central young again arm land tonight feel."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
