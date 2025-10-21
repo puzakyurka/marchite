@@ -1,0 +1,25 @@
+{
+    "name": "Christine Ford",
+    "age": 100,
+    "address": {
+        "street": "Brenda Lodge",
+        "city": "Andrewsburgh",
+        "state": "New Mexico",
+        "zip": "90392"
+    },
+    "contact": {
+        "phone": "323.415.2451x94531",
+        "servicePhone": "800208360"
+    },
+    "birthday": "1925-20-09",
+    "ip": "55.143.232.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty tree network sing parent. Mean ten identify official attorney lawyer international.\nFast administration well many. Final nothing hour serious us. Type thus cut born green ask economic.",
+        "bio": "Partner agency protect modern image government hair radio. Same have head form believe. Professional east none ago fall lot."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
