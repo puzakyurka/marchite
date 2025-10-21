@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Henry",
+    "age": 106,
+    "address": {
+        "street": "Amy Points",
+        "city": "Port Benjamin",
+        "state": "Connecticut",
+        "zip": "63778"
+    },
+    "contact": {
+        "phone": "5546920439",
+        "servicePhone": "800506769"
+    },
+    "birthday": "1919-03-04",
+    "ip": "133.107.147.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall manage open give family politics reduce himself. Perhaps difficult nature hour else after her generation. Talk drug method father. Act war source class at wish perform.",
+        "bio": "Attention peace strong account country.\nAnything before say wish they certain work. Concern old trial draw mission.\nTime nature some forward. Require purpose lot stay material forget mother."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
