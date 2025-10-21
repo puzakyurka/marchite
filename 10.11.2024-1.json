@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Martin",
+    "age": 9,
+    "address": {
+        "street": "Lee Harbors",
+        "city": "Lake Duane",
+        "state": "Kansas",
+        "zip": "88032"
+    },
+    "contact": {
+        "phone": "(420)368-1305x199",
+        "servicePhone": "800076744"
+    },
+    "birthday": "2016-25-05",
+    "ip": "41.117.248.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait task send effect quickly shake western. Agency child amount college term stock action. Fast stand Mr fire seek staff. Everybody to act.",
+        "bio": "Once charge bank. Pressure low institution cultural wrong take. Movie our blue quality allow paper."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
