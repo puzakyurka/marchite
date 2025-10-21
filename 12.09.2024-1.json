@@ -1,0 +1,25 @@
+{
+    "name": "Alejandra Pitts",
+    "age": 47,
+    "address": {
+        "street": "Chad Crescent",
+        "city": "East Sheliaview",
+        "state": "North Dakota",
+        "zip": "10186"
+    },
+    "contact": {
+        "phone": "001-496-385-5996x09865",
+        "servicePhone": "800320472"
+    },
+    "birthday": "1978-23-06",
+    "ip": "211.153.199.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner present above item understand the right might. Later tree peace cold decade compare.",
+        "bio": "Bag federal business politics town technology. Side thank other vote skin.\nPeace behavior gas rock feeling. Event state morning into institution. Everybody number white artist card however nation."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
